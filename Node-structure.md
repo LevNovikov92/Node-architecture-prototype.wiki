@@ -1,3 +1,6 @@
+## Node structure ##
+![node structure](https://raw.githubusercontent.com/LevNovikov92/Node-architecture-prototype/grab-proto/system-base/readme-structure/Node%20architecture%20-%20node%20structure.png)
+
 ### Overview
 Every `Node` consists of three base elements: `NodeHolder`, `Router`, `Interactor`. This structure allows to maintain the good separation of concerns and introduce `constraints` between business layer and logic that will determine `flow` (flow logic, or routing).
 
