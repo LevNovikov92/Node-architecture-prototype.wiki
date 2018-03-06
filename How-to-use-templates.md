@@ -1,3 +1,3 @@
 Templates was created to speed up development process and reduce biolerplate code.
 
-Run /template/sync_templates.sh to add or update templates in your Android Studio.
+Run **/template/sync_templates.sh** to add or update templates in your Android Studio.
